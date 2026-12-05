@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="who up">
+<meta name="theme-color" content="#0d0e12">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>who up</title>
+<style>
+  :root { --ink:#0d0e12; --paper:#f2ede4; --dim:rgba(242,237,228,.58); --faint:rgba(242,237,228,.38); --amber:#e8a24a; --line:rgba(255,255,255,.08); color-scheme:dark; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; background:var(--ink); color:var(--paper); }
+  body {
+    min-height:100dvh; font-family: ui-serif,"New York",Georgia,serif;
+    padding: max(env(safe-area-inset-top),18px) max(env(safe-area-inset-right),14px) max(env(safe-area-inset-bottom),28px) max(env(safe-area-inset-left),14px);
+    background: radial-gradient(120% 70% at 50% -10%, #1b1d27 0%, var(--ink) 60%);
+  }
+  .wrap { max-width:1100px; margin:0 auto; }
+  [hidden] { display:none !important; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:4px 6px 4px; }
+  .brand { margin:0; font-weight:400; font-size:30px; letter-spacing:-.01em; }
+  .brand i { color:var(--amber); font-style:normal; }
+  .tag { margin:0 6px 16px; font-size:13px; color:var(--dim); }
+  .hbtns { display:flex; gap:6px; }
+  .link { font:inherit; font-size:14px; color:var(--amber); background:none; border:0; padding:6px 4px; cursor:pointer; text-decoration:none; }
+  .pill { font:inherit; font-size:14px; padding:7px 14px; border-radius:999px; border:1px solid rgba(255,255,255,.2); background:none; color:var(--paper); cursor:pointer; white-space:nowrap; }
+  .pill.on, .pill.p { background:var(--amber); border-color:var(--amber); color:#1a1205; }
+  .gname { margin:0 6px 12px; font-size:13px; letter-spacing:.24em; text-transform:uppercase; color:var(--dim); }
+
+  .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  @media (min-width:700px){ .grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  @media (min-width:1000px){ .grid { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+  .card {
+    position:relative; border-radius:28px; padding:14px 14px 13px; outline:none;
+    border:1px solid var(--line); box-shadow: 0 14px 30px -18px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,255,255,.06);
+    transition: background .8s ease, transform .15s ease; display:flex; flex-direction:column; gap:6px; min-height:260px;
+  }
+  body.editing .card.clock { cursor:pointer; animation: wob .9s ease-in-out infinite alternate; }
+  @keyframes wob { from { transform:rotate(-.4deg); } to { transform:rotate(.4deg); } }
+  .x { position:absolute; top:-6px; right:-6px; width:30px; height:30px; border-radius:50%; border:0; background:#2a2d38; color:var(--paper); font-size:18px; line-height:30px; cursor:pointer; display:none; box-shadow:0 4px 10px rgba(0,0,0,.5); }
+  body.editing .x { display:block; }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:6px; }
+  .who { font-size:19px; line-height:1.1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .glyph { font-size:16px; opacity:.85; }
+  .mood { font-size:12px; letter-spacing:.06em; color:var(--amber); font-style:italic; margin-top:-2px; }
+  svg.dial { width:100%; max-width:120px; align-self:center; margin:2px 0; }
+  .face { fill:rgba(255,255,255,.04); stroke:rgba(255,255,255,.28); stroke-width:1; }
+  .tick { stroke:rgba(255,255,255,.55); stroke-width:1.4; stroke-linecap:round; }
+  .tick.q { stroke:#fff; stroke-width:2.2; }
+  .hand { stroke:var(--paper); stroke-linecap:round; }
+  .sec { stroke:var(--amber); stroke-width:1; }
+  .digital { display:flex; align-items:baseline; justify-content:center; gap:4px; font-variant-numeric:tabular-nums; }
+  .hm { font-size:36px; }
+  .ss { font-size:15px; color:var(--dim); }
+  .meta { margin-top:auto; display:flex; flex-direction:column; gap:2px; font-size:13px; color:var(--dim); }
+  .meta .city { color:var(--paper); font-size:14px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .meta .rel { white-space:nowrap; }
+  .add { align-items:center; justify-content:center; cursor:pointer; border-style:dashed; border-color:rgba(255,255,255,.22); background:transparent; color:var(--dim); font:inherit; font-size:17px; text-align:center; }
+  .add b { display:block; font-weight:400; font-size:42px; color:var(--amber); line-height:1; margin-bottom:6px; }
+
+  .empty { border:1px dashed rgba(255,255,255,.22); border-radius:28px; padding:26px 20px; text-align:center; }
+  .empty h2 { margin:0 0 6px; font-weight:400; font-size:24px; }
+  .empty p { margin:0 0 18px; color:var(--dim); font-size:14px; }
+  .empty .row { justify-content:center; }
+
+  .panel { margin:18px 0 0; padding:18px 16px 14px; border-radius:28px; border:1px solid var(--line); background:linear-gradient(160deg,#1a1d27,#12141b); }
+  .panel h2 { margin:0 0 4px; font-weight:400; font-size:24px; }
+  details.panel summary { cursor:pointer; list-style:none; font-size:17px; }
+  details.panel summary::-webkit-details-marker { display:none; }
+  details.panel summary::after { content:" ＋"; color:var(--amber); }
+  details.panel[open] summary::after { content:" －"; }
+  details.panel ol { margin:12px 0 4px; padding-left:20px; color:var(--dim); font-size:14px; line-height:1.55; }
+  details.panel ol b { color:var(--paper); font-weight:400; }
+  .hint { font-size:13px; color:var(--dim); margin:0 0 14px; }
+  .pgrid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px; }
+  .wide { grid-column:1/-1; }
+  .lab { display:block; min-width:0; }
+  .lab > span { display:block; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--dim); margin:0 0 6px; }
+  input, select { width:100%; min-width:0; font:inherit; font-size:17px; padding:12px 14px; border-radius:14px; border:1px solid rgba(255,255,255,.16); background:#0f1117; color:var(--paper); appearance:none; -webkit-appearance:none; }
+  select { background-image:linear-gradient(45deg,transparent 50%,var(--dim) 50%),linear-gradient(135deg,var(--dim) 50%,transparent 50%); background-position:calc(100% - 20px) 55%,calc(100% - 14px) 55%; background-size:6px 6px; background-repeat:no-repeat; padding-right:34px; }
+  input[type=time], input[type=date] { min-height:48px; }
+  input::placeholder { color:var(--faint); }
+  .check { display:flex; gap:10px; align-items:flex-start; font-size:14px; color:var(--dim); cursor:pointer; }
+  .check input { width:20px; height:20px; padding:0; margin:1px 0 0; flex:none; border-radius:6px; appearance:auto; -webkit-appearance:checkbox; accent-color:var(--amber); }
+  .cb { position:relative; }
+  .opts { position:absolute; z-index:30; left:0; right:0; top:calc(100% + 6px); max-height:260px; overflow:auto; margin:0; padding:6px; list-style:none; background:#1d2029; border:1px solid rgba(255,255,255,.14); border-radius:16px; box-shadow:0 18px 40px -10px rgba(0,0,0,.85); }
+  .opts li { padding:10px 12px; border-radius:10px; display:flex; flex-direction:column; gap:2px; cursor:pointer; }
+  .opts li.on { background:rgba(232,162,74,.18); }
+  .opts b { font-weight:400; font-size:17px; }
+  .opts small { color:var(--dim); font-size:12px; }
+  .r { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:11px 4px; border-top:1px solid rgba(255,255,255,.07); }
+  .rl { min-width:0; }
+  .rl b { font-weight:400; font-size:17px; display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .rl small { color:var(--dim); font-size:13px; }
+  .rt { text-align:right; font-size:26px; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .rt small { display:block; font-size:12px; color:var(--dim); }
+  .r.src .rt { color:var(--amber); }
+  .row { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+  .msg { min-height:18px; font-size:13px; color:var(--amber); margin-top:8px; }
+
+  .bar { margin:0 0 12px; padding:10px 14px; border-radius:16px; background:rgba(232,162,74,.12); border:1px solid rgba(232,162,74,.35); font-size:13px; display:flex; gap:12px; align-items:center; justify-content:space-between; }
+  .bar .link { white-space:nowrap; }
+  footer { margin:18px 6px 0; font-size:12px; color:var(--dim); letter-spacing:.03em; line-height:1.5; }
+
+  /* event card */
+  .ev { max-width:520px; margin:6px auto 0; padding:24px 20px 18px; border-radius:32px; border:1px solid var(--line); background:linear-gradient(165deg,#241d33 0%,#141620 55%,#10121a 100%); box-shadow:0 24px 50px -24px rgba(0,0,0,.9); }
+  .kind { font-size:12px; letter-spacing:.26em; text-transform:uppercase; color:var(--amber); }
+  .ev h2 { margin:6px 0 4px; font-weight:400; font-size:34px; line-height:1.1; overflow-wrap:anywhere; }
+  .srcline { margin:0 0 20px; font-size:14px; color:var(--dim); }
+  .big { margin:18px 0 4px; text-align:center; }
+  .big .t { font-size:72px; line-height:1; font-variant-numeric:tabular-nums; color:var(--amber); }
+  .big .d { margin-top:8px; font-size:16px; }
+  .big .s { margin-top:4px; font-size:13px; color:var(--dim); }
+  .wait { margin:16px 0 0; padding:16px; border-radius:18px; border:1px dashed rgba(255,255,255,.18); text-align:center; color:var(--dim); font-size:14px; }
+  .ev details { margin-top:16px; border-top:1px solid var(--line); padding-top:12px; }
+  .ev details summary { cursor:pointer; color:var(--amber); font-size:15px; list-style:none; }
+  .ev details summary::-webkit-details-marker { display:none; }
+  .mk { display:block; text-align:center; margin:18px auto 0; }
+
+  dialog { border:1px solid rgba(255,255,255,.14); border-radius:26px; background:#16181f; color:var(--paper); padding:22px; width:min(92vw,380px); font-family:inherit; overflow:visible; }
+  dialog::backdrop { background:rgba(0,0,0,.6); backdrop-filter:blur(6px); }
+  dialog h3 { margin:0; font-weight:400; font-size:22px; }
+  dialog .lab { margin-top:14px; }
+  .err { min-height:18px; font-size:13px; color:#e97b6b; margin-top:8px; }
+  .drow { display:flex; gap:10px; justify-content:space-between; align-items:center; margin-top:10px; }
+  .drow .rgt { display:flex; gap:10px; }
+  .danger { color:#e97b6b; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar" id="updbar" hidden><span>A newer version of who up is out.</span><button class="link" id="upd" type="button">Refresh</button></div>
+  <div class="bar" id="grpbar" hidden><span id="grptxt"></span><button class="link" id="grpsave" type="button">Save to my board</button></div>
+  <div class="bar" id="exbar" hidden><span>This is an example crew. Edit it into yours, or clear it.</span><button class="link" id="exclear" type="button">Clear</button></div>
+  <div class="bar" id="badbar" hidden><span>That link looks broken or incomplete. Ask whoever sent it for a fresh one.</span><button class="link" id="badok" type="button">OK</button></div>
+
+  <!-- ================= BOARD ================= -->
+  <div id="boardView">
+    <header>
+      <h1 class="brand">who up<i>?</i></h1>
+      <div class="hbtns">
+        <button class="pill" id="editBtn" type="button">Edit</button>
+        <button class="pill" id="shareGrp" type="button">Share group ↗</button>
+      </div>
+    </header>
+    <p class="tag">for friends who go live together at ridiculous hours.</p>
+    <p class="gname" id="gname"></p>
+
+    <div class="empty" id="empty" hidden>
+      <h2>No one's here yet</h2>
+      <p>Add the people you go live with, one clock each. Two clocks or twenty.</p>
+      <div class="row">
+        <button class="pill p" id="firstAdd" type="button">＋ Add a clock</button>
+        <button class="pill" id="loadEx" type="button">Show me an example</button>
+      </div>
+    </div>
+    <main class="grid" id="grid"></main>
+
+    <details class="panel" id="howto">
+      <summary>How who up works</summary>
+      <ol>
+        <li><b>Add your crew.</b> Tap Edit, then ＋, and give each person a name and their city.</li>
+        <li><b>Plan a live.</b> Pick the type, time, length and the city it's happening in. You'll see what time that is for everyone on your board.</li>
+        <li><b>Send the event link.</b> Whoever opens it types their own city and gets the time for them, plus an Add to calendar button.</li>
+        <li><b>Share the group</b> with your crew so they get the same board on their phones.</li>
+      </ol>
+      <p class="hint">Everything stays on this phone. Links are snapshots: if you change something, send a new link.</p>
+    </details>
+
+    <section class="panel" id="composer" aria-labelledby="ch">
+      <h2 id="ch">Plan a live</h2>
+      <p class="hint">Set it in whatever city it's happening in. Anyone with the link picks their own city to see their time.</p>
+      <div class="pgrid">
+        <label class="lab"><span>Type</span>
+          <select id="ty"></select>
+        </label>
+        <label class="lab"><span>Host</span><input id="ho" maxlength="30" autocomplete="off" placeholder="who's going live"></label>
+        <label class="lab wide" id="tcw" hidden><span>Your event type</span><input id="tc" maxlength="30" autocomplete="off" placeholder="e.g. Karaoke night"></label>
+        <label class="lab"><span>Date</span><input type="date" id="pd"></label>
+        <label class="lab"><span>Starts</span><input type="time" id="pt" value="21:00"></label>
+        <label class="lab"><span>Length</span><select id="ln"></select></label>
+        <label class="lab"><span>Repeats</span>
+          <select id="rp"><option value="">Doesn't repeat</option><option value="d">Every day</option><option value="w">Every week</option></select>
+        </label>
+        <label class="lab wide"><span>Happening in (city or zone)</span>
+          <div class="cb"><input id="ez" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search a city, or EST, GMT…" role="combobox" aria-expanded="false" aria-controls="ezo"><ul class="opts" id="ezo" role="listbox" hidden></ul></div>
+        </label>
+        <label class="check wide"><input type="checkbox" id="ic"><span>Include my crew's names and times on the event card (people who open it can see them)</span></label>
+      </div>
+      <div id="prev" aria-live="polite"></div>
+      <div class="row">
+        <button class="pill p" id="copyEv" type="button">Copy event link</button>
+        <button class="pill" id="shareEv" type="button">Share ↗</button>
+        <a class="pill" id="peek" target="_blank" rel="noopener">Preview card</a>
+      </div>
+      <div class="msg" id="evmsg"></div>
+    </section>
+
+    <footer>Your board lives on this phone only. Nobody sees your changes unless you share a link.</footer>
+  </div>
+
+  <!-- ================= EVENT CARD ================= -->
+  <div id="eventView" hidden>
+    <article class="ev">
+      <div class="kind" id="evKind"></div>
+      <h2 id="evTitle"></h2>
+      <p class="srcline" id="evSrc"></p>
+      <label class="lab"><span>Where are you?</span>
+        <div class="cb"><input id="me" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Enter your city" role="combobox" aria-expanded="false" aria-controls="meo"><ul class="opts" id="meo" role="listbox" hidden></ul></div>
+      </label>
+      <div class="wait" id="evWait">Type your city (or EST, GMT, SAST…) to see what time this is for you.</div>
+      <div class="big" id="evBig" hidden>
+        <div class="t" id="evT"></div>
+        <div class="d" id="evD"></div>
+        <div class="s" id="evS"></div>
+      </div>
+      <div class="row" style="justify-content:center">
+        <button class="pill p" id="cal" type="button">Add to calendar</button>
+        <button class="pill" id="copyMe" type="button">Copy link</button>
+      </div>
+      <div class="msg" id="evmsg2" style="text-align:center"></div>
+      <details id="crewD" hidden>
+        <summary>See everyone's times</summary>
+        <div id="crew"></div>
+      </details>
+    </article>
+    <a class="link mk" href="./">Make your own who up board →</a>
+  </div>
+</div>
+
+<dialog id="ed">
+  <form method="dialog" id="form">
+    <h3 id="edh">Add a clock</h3>
+    <label class="lab"><span>Name</span><input id="nm" maxlength="24" autocomplete="off" placeholder="what you call them"></label>
+    <label class="lab"><span>City</span>
+      <div class="cb"><input id="pl" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search a city or time zone" role="combobox" aria-expanded="false" aria-controls="plo"><ul class="opts" id="plo" role="listbox" hidden></ul></div>
+    </label>
+    <div class="err" id="err"></div>
+    <div class="drow">
+      <button class="link danger" type="button" id="del">Remove</button>
+      <span class="rgt">
+        <button class="pill" type="button" id="cancel">Cancel</button>
+        <button class="pill p" type="submit">Save</button>
+      </span>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="gd">
+  <form method="dialog" id="gform">
+    <h3>Name your group</h3>
+    <label class="lab"><span>Group name</span><input id="gn" maxlength="30" autocomplete="off" placeholder="the crew"></label>
+    <div class="drow"><span></span><span class="rgt"><button class="pill" type="button" id="gcancel">Cancel</button><button class="pill p" type="submit">Save</button></span></div>
+  </form>
+</dialog>
+
+<script>
+(() => {
+  const BUILD = "20261205022358";
+  const KEY = "whoup.board.v1", DRAFT = "whoup.draft.v1", OLD = ["meridians.mine.v1", "meridians.v2"];
+  const MAX = 20;
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const enc = o => btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+  const dec = s => JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,"+").replace(/_/g,"/")))));
+  const validTz = tz => { try { return typeof tz === "string" && tz.length > 0 && !!new Intl.DateTimeFormat("en",{timeZone:tz}); } catch { return false; } };
+  const okP = p => p && typeof p.name === "string" && validTz(p.tz) && (p.city == null || typeof p.city === "string");
+  const okPeople = a => Array.isArray(a) && a.length <= MAX && a.every(okP);
+  const clean = a => a.map(p => ({ name: p.name.slice(0, 24), tz: p.tz, city: (p.city || "").slice(0, 40) }));
+  const devTz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+
+  // ---------- time maths ----------
+  const fmts = {};
+  const fmt = tz => fmts[tz] || (fmts[tz] = new Intl.DateTimeFormat("en-GB", { timeZone: tz, hourCycle: "h23", year:"numeric", month:"numeric", day:"numeric", hour:"numeric", minute:"numeric", second:"numeric" }));
+  const parts = (d, tz) => { const o = {}; for (const p of fmt(tz).formatToParts(d)) if (p.type !== "literal") o[p.type] = +p.value; return o; };
+  const wall = p => Date.UTC(p.year, p.month-1, p.day, p.hour, p.minute, p.second);
+  const dayNo = p => Date.UTC(p.year, p.month-1, p.day) / 864e5;
+  const pad = n => String(n).padStart(2,"0");
+  const cityOf = tz => tz.split("/").pop().replace(/_/g," ");
+  const offset = (ms, tz) => wall(parts(new Date(ms), tz)) - Math.floor(ms/1000)*1000;
+  const fmtOff = o => { const m = Math.round(Math.abs(o)/60000); return (o<0?"−":"+") + Math.floor(m/60) + (m%60 ? ":"+pad(m%60) : ""); };
+  function toUtc(y, m, d, h, mi, tz) {   // wall-clock time in a zone -> UTC ms (daylight-saving aware)
+    const g = Date.UTC(y, m-1, d, h, mi);
+    let u = g - offset(g, tz);
+    const o2 = offset(u, tz);
+    if (g - o2 !== u) u = g - o2;
+    return u;
+  }
+  const ymd = s => s.split("-").map(Number);
+  const addDays = (s, n) => { const [y,m,d] = ymd(s), t = new Date(Date.UTC(y, m-1, d + n)); return `${t.getUTCFullYear()}-${pad(t.getUTCMonth()+1)}-${pad(t.getUTCDate())}`; };
+  const todayIn = tz => { const p = parts(new Date(), tz); return `${p.year}-${pad(p.month)}-${pad(p.day)}`; };
+  const fmtDay = (ms, tz) => new Intl.DateTimeFormat("en-GB", { timeZone: tz, weekday: "short", day: "numeric", month: "short" }).format(new Date(ms));
+  const hhmm = (ms, tz) => { const t = parts(new Date(ms), tz); return `${pad(t.hour)}:${pad(t.minute)}`; };
+  const lenTxt = m => m < 60 ? `${m} min` : (m % 60 ? `${Math.floor(m/60)} h ${m%60} min` : `${m/60} h`);
+
+  // Abbreviations aren't standardised worldwide: common ones are named, the rest fall back to UTC offsets.
+  const NAMES = {};
+  const nm = (a, zs) => zs.split(" ").forEach(z => NAMES[z] = a.split("/"));
+  nm("SAST","Africa/Johannesburg Africa/Maseru Africa/Mbabane");
+  nm("CAT","Africa/Harare Africa/Maputo Africa/Lusaka Africa/Gaborone Africa/Windhoek Africa/Lubumbashi");
+  nm("WAT","Africa/Lagos Africa/Kinshasa Africa/Luanda Africa/Douala");
+  nm("EAT","Africa/Nairobi Africa/Addis_Ababa Africa/Dar_es_Salaam Africa/Kampala Africa/Mogadishu");
+  nm("EET/EEST","Africa/Cairo Europe/Athens Europe/Helsinki Europe/Kyiv Europe/Bucharest Europe/Sofia Europe/Riga Europe/Vilnius Europe/Tallinn Asia/Beirut");
+  nm("GMT/BST","Europe/London"); nm("GMT/IST","Europe/Dublin");
+  nm("GMT","Africa/Accra Africa/Abidjan Africa/Dakar Atlantic/Reykjavik");
+  nm("WET/WEST","Europe/Lisbon Atlantic/Canary");
+  nm("CET/CEST","Europe/Paris Europe/Berlin Europe/Madrid Europe/Rome Europe/Amsterdam Europe/Brussels Europe/Vienna Europe/Zurich Europe/Stockholm Europe/Oslo Europe/Copenhagen Europe/Warsaw Europe/Prague Europe/Budapest Africa/Algiers Africa/Tunis");
+  nm("MSK","Europe/Moscow"); nm("TRT","Europe/Istanbul");
+  nm("IST","Asia/Kolkata"); nm("IST/IDT","Asia/Jerusalem"); nm("GST","Asia/Dubai");
+  nm("AST","Asia/Riyadh Asia/Qatar Asia/Baghdad Asia/Kuwait"); nm("PKT","Asia/Karachi");
+  nm("ICT","Asia/Bangkok Asia/Ho_Chi_Minh"); nm("WIB","Asia/Jakarta"); nm("SGT","Asia/Singapore");
+  nm("MYT","Asia/Kuala_Lumpur"); nm("HKT","Asia/Hong_Kong"); nm("CST","Asia/Shanghai Asia/Taipei");
+  nm("PHT","Asia/Manila"); nm("JST","Asia/Tokyo"); nm("KST","Asia/Seoul");
+  nm("AEST/AEDT","Australia/Sydney Australia/Melbourne Australia/Hobart Australia/Canberra");
+  nm("AEST","Australia/Brisbane"); nm("ACST/ACDT","Australia/Adelaide"); nm("ACST","Australia/Darwin");
+  nm("AWST","Australia/Perth"); nm("NZST/NZDT","Pacific/Auckland"); nm("BRT","America/Sao_Paulo");
+  function abbr(tz, ms = Date.now()) {
+    const y = new Date(ms).getUTCFullYear();
+    const o = offset(ms, tz), std = Math.min(offset(Date.UTC(y,0,1), tz), offset(Date.UTC(y,6,1), tz));
+    const m = NAMES[tz];
+    if (m) return (o > std && m[1]) ? m[1] : m[0];
+    let s = "";
+    try { s = new Intl.DateTimeFormat("en-US",{timeZone:tz,timeZoneName:"short"}).formatToParts(new Date(ms)).find(p => p.type === "timeZoneName").value; } catch {}
+    if (s && !/^GMT[+\-−]/.test(s)) return s;
+    return "UTC" + fmtOff(o);
+  }
+
+  // ---------- place search ----------
+  const ALIASES = {
+    "New York":"America/New_York","Hartford":"America/New_York","Boston":"America/New_York","Philadelphia":"America/New_York","Washington DC":"America/New_York","Miami":"America/New_York","Atlanta":"America/New_York","Detroit":"America/New_York","Toronto":"America/Toronto","Montreal":"America/Toronto","Ottawa":"America/Toronto",
+    "Chicago":"America/Chicago","Houston":"America/Chicago","Dallas":"America/Chicago","Austin":"America/Chicago","New Orleans":"America/Chicago","Minneapolis":"America/Chicago","Winnipeg":"America/Winnipeg","Mexico City":"America/Mexico_City",
+    "Denver":"America/Denver","Salt Lake City":"America/Denver","Calgary":"America/Edmonton","Edmonton":"America/Edmonton","Phoenix":"America/Phoenix",
+    "Los Angeles":"America/Los_Angeles","San Francisco":"America/Los_Angeles","Seattle":"America/Los_Angeles","Portland":"America/Los_Angeles","Las Vegas":"America/Los_Angeles","San Diego":"America/Los_Angeles","Vancouver":"America/Vancouver",
+    "Anchorage":"America/Anchorage","Honolulu":"Pacific/Honolulu","Halifax":"America/Halifax","St John's":"America/St_Johns",
+    "Bogotá":"America/Bogota","Lima":"America/Lima","Santiago":"America/Santiago","Buenos Aires":"America/Argentina/Buenos_Aires","São Paulo":"America/Sao_Paulo","Rio de Janeiro":"America/Sao_Paulo","Caracas":"America/Caracas","Havana":"America/Havana","Kingston":"America/Jamaica","Panama City":"America/Panama","San Juan":"America/Puerto_Rico",
+    "London":"Europe/London","Reading":"Europe/London","Manchester":"Europe/London","Birmingham":"Europe/London","Liverpool":"Europe/London","Leeds":"Europe/London","Bristol":"Europe/London","Oxford":"Europe/London","Cambridge":"Europe/London","Edinburgh":"Europe/London","Glasgow":"Europe/London","Cardiff":"Europe/London","Belfast":"Europe/London",
+    "Dublin":"Europe/Dublin","Lisbon":"Europe/Lisbon","Madrid":"Europe/Madrid","Barcelona":"Europe/Madrid","Paris":"Europe/Paris","Brussels":"Europe/Brussels","Amsterdam":"Europe/Amsterdam","Berlin":"Europe/Berlin","Munich":"Europe/Berlin","Frankfurt":"Europe/Berlin","Hamburg":"Europe/Berlin","Zurich":"Europe/Zurich","Geneva":"Europe/Zurich","Vienna":"Europe/Vienna","Rome":"Europe/Rome","Milan":"Europe/Rome",
+    "Stockholm":"Europe/Stockholm","Oslo":"Europe/Oslo","Copenhagen":"Europe/Copenhagen","Helsinki":"Europe/Helsinki","Warsaw":"Europe/Warsaw","Prague":"Europe/Prague","Budapest":"Europe/Budapest","Athens":"Europe/Athens","Istanbul":"Europe/Istanbul","Moscow":"Europe/Moscow","Kyiv":"Europe/Kyiv","Bucharest":"Europe/Bucharest","Reykjavik":"Atlantic/Reykjavik",
+    "Cape Town":"Africa/Johannesburg","Johannesburg":"Africa/Johannesburg","Pretoria":"Africa/Johannesburg","Durban":"Africa/Johannesburg","Stellenbosch":"Africa/Johannesburg","Gqeberha":"Africa/Johannesburg","Bloemfontein":"Africa/Johannesburg",
+    "Windhoek":"Africa/Windhoek","Harare":"Africa/Harare","Maputo":"Africa/Maputo","Lusaka":"Africa/Lusaka","Gaborone":"Africa/Gaborone","Lagos":"Africa/Lagos","Accra":"Africa/Accra","Nairobi":"Africa/Nairobi","Addis Ababa":"Africa/Addis_Ababa","Dar es Salaam":"Africa/Dar_es_Salaam","Kampala":"Africa/Kampala","Kigali":"Africa/Kigali","Cairo":"Africa/Cairo","Casablanca":"Africa/Casablanca","Algiers":"Africa/Algiers","Tunis":"Africa/Tunis","Dakar":"Africa/Dakar","Kinshasa":"Africa/Kinshasa","Luanda":"Africa/Luanda",
+    "Dubai":"Asia/Dubai","Abu Dhabi":"Asia/Dubai","Doha":"Asia/Qatar","Riyadh":"Asia/Riyadh","Tehran":"Asia/Tehran","Tel Aviv":"Asia/Jerusalem","Jerusalem":"Asia/Jerusalem","Karachi":"Asia/Karachi","Mumbai":"Asia/Kolkata","Delhi":"Asia/Kolkata","Bangalore":"Asia/Kolkata","Kolkata":"Asia/Kolkata","Chennai":"Asia/Kolkata","Colombo":"Asia/Colombo","Kathmandu":"Asia/Kathmandu","Dhaka":"Asia/Dhaka",
+    "Bangkok":"Asia/Bangkok","Hanoi":"Asia/Ho_Chi_Minh","Ho Chi Minh City":"Asia/Ho_Chi_Minh","Jakarta":"Asia/Jakarta","Singapore":"Asia/Singapore","Kuala Lumpur":"Asia/Kuala_Lumpur","Manila":"Asia/Manila","Hong Kong":"Asia/Hong_Kong","Shanghai":"Asia/Shanghai","Beijing":"Asia/Shanghai","Taipei":"Asia/Taipei","Seoul":"Asia/Seoul","Tokyo":"Asia/Tokyo","Osaka":"Asia/Tokyo",
+    "Sydney":"Australia/Sydney","Melbourne":"Australia/Melbourne","Canberra":"Australia/Sydney","Brisbane":"Australia/Brisbane","Adelaide":"Australia/Adelaide","Perth":"Australia/Perth","Darwin":"Australia/Darwin","Hobart":"Australia/Hobart","Auckland":"Pacific/Auckland","Wellington":"Pacific/Auckland","Fiji":"Pacific/Fiji"
+  };
+  const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[_\/]/g," ").replace(/\s+/g," ").trim();
+  const entries = [], seen = new Set();
+  const add = (label, tz) => { if (!validTz(tz)) return; const k = label.toLowerCase()+"|"+tz; if (seen.has(k)) return; seen.add(k); entries.push({ label, tz, nl: norm(label), key: norm(label+" "+tz) }); };
+  for (const [c, z] of Object.entries(ALIASES)) add(c, z);
+  try { for (const z of Intl.supportedValuesOf("timeZone")) add(cityOf(z), z); } catch {}
+  add("UTC", "UTC");
+  const subOf = e => { const now = Date.now(); return `${abbr(e.tz, now)} · UTC${fmtOff(offset(now, e.tz))} · ${hhmm(now, e.tz)}`; };
+  function search(q) {
+    q = norm(q); if (!q) return [];
+    const now = Date.now(), up = q.toUpperCase(), hits = [];
+    for (const e of entries) {
+      let s = -1;
+      if (e.nl.startsWith(q)) s = 0;
+      else if (q.length >= 2 && q.length <= 5 && abbr(e.tz, now).toUpperCase() === up) s = 0.5;
+      else if (e.key.includes(q)) s = 1;
+      if (s >= 0) hits.push([s, e]);
+    }
+    hits.sort((a, b) => a[0] - b[0] || a[1].label.localeCompare(b[1].label));
+    return hits.slice(0, 12).map(h => h[1]);
+  }
+  function combo(input, list, onPick) {
+    let items = [], on = -1;
+    const draw = () => { list.innerHTML = items.map((e, i) => `<li role="option" data-i="${i}" class="${i === on ? "on" : ""}"><b>${esc(e.label)}</b><small>${esc(subOf(e))}</small></li>`).join(""); list.hidden = !items.length; input.setAttribute("aria-expanded", String(!!items.length)); };
+    const show = () => { items = search(input.value); on = items.length ? 0 : -1; draw(); };
+    const pick = e => { input.value = e.label; items = []; draw(); onPick(e); };
+    input.addEventListener("input", show);
+    input.addEventListener("focus", () => input.select());
+    input.addEventListener("blur", () => setTimeout(() => { items = []; draw(); }, 150));
+    list.addEventListener("pointerdown", ev => { const li = ev.target.closest("li"); if (li) { ev.preventDefault(); pick(items[+li.dataset.i]); } });
+    input.addEventListener("keydown", ev => {
+      if (!items.length) return;
+      if (ev.key === "ArrowDown") { ev.preventDefault(); on = (on+1) % items.length; draw(); }
+      else if (ev.key === "ArrowUp") { ev.preventDefault(); on = (on-1+items.length) % items.length; draw(); }
+      else if (ev.key === "Enter") { ev.preventDefault(); pick(items[Math.max(on,0)]); }
+      else if (ev.key === "Escape") { items = []; draw(); }
+    });
+  }
+  const exactPick = v => { const q = norm(v); const h = entries.find(x => x.nl === q); return h ? { tz: h.tz, label: h.label } : null; };
+
+  // ---------- sharing helpers ----------
+  const base = location.origin + location.pathname;
+  async function copy(text, out) {
+    try { await navigator.clipboard.writeText(text); out.textContent = "Link copied."; }
+    catch { prompt("Copy this link:", text); }
+    setTimeout(() => out.textContent = "", 2500);
+  }
+  async function share(title, url, out) {
+    if (navigator.share) { try { await navigator.share({ title, url }); } catch {} return; }
+    copy(url, out);
+  }
+  window.addEventListener("hashchange", () => location.reload());
+
+  // ---------- the two views ----------
+  const TYPES = ["Live", "Daily live", "Collab live", "Panel", "Battle", "Q&A", "Watch party"];
+  const LENS = [15, 30, 45, 60, 90, 120, 150, 180, 240, 300, 360];
+  const MOODS = h => h < 2 || h >= 23 ? "up way too late" : h < 5 ? "should be asleep" : h < 8 ? "early bird?" : h < 18 ? "up" : "prime time";
+  const palette = h => h >= 21 || h < 5 ? ["#171b33","#0b0d17"] : h < 8 ? ["#5b4a6e","#241d33"] : h < 17 ? ["#3d5a80","#1c2a40"] : ["#7a4a3d","#2b1b1f"];
+
+  function readEvent(h) {
+    const e = dec(h);
+    if (!e || typeof e !== "object") return null;
+    if (!(e.z && validTz(e.z.tz) && typeof e.z.label === "string")) return null;
+    if (!/^\d{4}-\d\d-\d\d$/.test(e.d) || !/^\d\d:\d\d$/.test(e.t)) return null;
+    e.l = LENS.includes(+e.l) ? +e.l : 60;
+    e.r = e.r === "d" || e.r === "w" ? e.r : "";
+    e.k = String(e.k || "Live").slice(0, 30); e.h = String(e.h || "").slice(0, 30);
+    e.x = okPeople(e.x) ? clean(e.x) : [];
+    return e;
+  }
+  // Next start for an event, in UTC ms: the given date, or for repeats the next occurrence not yet over.
+  function nextStart(e, now = Date.now()) {
+    const [h, mi] = e.t.split(":").map(Number);
+    const at = d => { const [y, m, dd] = ymd(d); return toUtc(y, m, dd, h, mi, e.z.tz); };
+    if (!e.r) return at(e.d);
+    const step = e.r === "d" ? 1 : 7;
+    let d = e.d;
+    const t0 = todayIn(e.z.tz);
+    const dnum = s => { const [y, m, dd] = ymd(s); return Date.UTC(y, m-1, dd) / 864e5; };
+    if (d < t0) d = addDays(d, Math.max(0, Math.floor((dnum(t0) - dnum(d)) / step) * step - step));
+    for (let i = 0; i < 20; i++) { const u = at(d); if (u + e.l * 60000 > now) return u; d = addDays(d, step); }
+    return at(d);
+  }
+  const titleOf = e => e.h ? `${e.h}'s ${e.k.toLowerCase()}` : e.k;
+  const repTxt = r => r === "d" ? "every day" : r === "w" ? "every week" : "";
+
+  const hash = location.hash;
+  let ev = null, bad = false;
+  if (hash.startsWith("#e=")) { try { ev = readEvent(hash.slice(3)); } catch {} if (!ev) bad = true; }
+
+  if (ev) eventView(ev); else boardView();
+  if (bad) { $("badbar").hidden = false; $("badok").onclick = () => { $("badbar").hidden = true; history.replaceState(null, "", location.pathname); }; }
+
+  // ================= EVENT CARD =================
+  function eventView(e) {
+    $("boardView").hidden = true; $("eventView").hidden = false;
+    document.title = titleOf(e) + " · who up";
+    $("evKind").textContent = [e.k, repTxt(e.r)].filter(Boolean).join(" · ");
+    $("evTitle").textContent = titleOf(e);
+    let you = null;
+    const me = $("me"); me.value = "";
+    combo(me, $("meo"), p => { you = { tz: p.tz, label: p.label }; draw(); });
+    me.addEventListener("blur", () => { me.value = you ? you.label : ""; });
+    if (e.x.length) $("crewD").hidden = false;
+    function draw() {
+      const u = nextStart(e), end = u + e.l * 60000, z = e.z.tz;
+      $("evSrc").textContent = `${hhmm(u, z)} ${abbr(z, u)} in ${e.z.label} · ${fmtDay(u, z)} · ${lenTxt(e.l)}`;
+      $("evWait").hidden = !!you; $("evBig").hidden = !you;
+      if (you) {
+        const yt = parts(new Date(u), you.tz), st = parts(new Date(u), z), dd = dayNo(yt) - dayNo(st);
+        $("evT").textContent = hhmm(u, you.tz);
+        $("evD").textContent = fmtDay(u, you.tz) + (dd ? (dd > 0 ? " · the next day for you" : " · the day before for you") : "");
+        $("evS").textContent = `${you.label} · ${abbr(you.tz, u)} · until ${hhmm(end, you.tz)}` + (e.r ? ` · ${repTxt(e.r)}` : "");
+      }
+      $("crew").innerHTML = e.x.map(p => { const t = parts(new Date(u), p.tz); return `<div class="r"><div class="rl"><b>${esc(p.name || "—")}</b><small>${esc(p.city || cityOf(p.tz))} · ${esc(abbr(p.tz, u))}</small></div><div class="rt">${pad(t.hour)}:${pad(t.minute)}<small>${esc(fmtDay(u, p.tz))}</small></div></div>`; }).join("");
+    }
+    draw(); setInterval(draw, 30000);
+    $("cal").onclick = () => downloadIcs(e);
+    $("copyMe").onclick = () => copy(location.href, $("evmsg2"));
+  }
+
+  function downloadIcs(e) {
+    const u = nextStart(e), [h, mi] = e.t.split(":").map(Number);
+    const z = d => new Date(d).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    const icsEsc = s => String(s).replace(/[\\;,]/g, m => "\\" + m).replace(/\n/g, "\\n");
+    const L = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//who up//EN","CALSCALE:GREGORIAN","BEGIN:VEVENT",
+      "UID:" + u + "-" + Math.random().toString(36).slice(2) + "@whoup", "DTSTAMP:" + z(Date.now())];
+    if (e.r) {
+      // Repeats are anchored to the host's city, so daylight-saving changes elsewhere shift the local time correctly.
+      const p = parts(new Date(u), e.z.tz);
+      L.push(`DTSTART;TZID=${e.z.tz}:${p.year}${pad(p.month)}${pad(p.day)}T${pad(h)}${pad(mi)}00`, `DURATION:PT${e.l}M`, "RRULE:FREQ=" + (e.r === "d" ? "DAILY" : "WEEKLY"));
+    } else {
+      L.push("DTSTART:" + z(u), "DTEND:" + z(u + e.l * 60000));
+    }
+    L.push("SUMMARY:" + icsEsc(titleOf(e) + " (who up)"), "URL:" + location.href,
+      "DESCRIPTION:" + icsEsc("Live on TikTok. Link: " + location.href),
+      "BEGIN:VALARM","TRIGGER:-PT15M","ACTION:DISPLAY","DESCRIPTION:" + icsEsc(titleOf(e) + " starts in 15 minutes"),"END:VALARM",
+      "END:VEVENT","END:VCALENDAR");
+    const a = document.createElement("a");
+    a.href = "data:text/calendar;charset=utf-8," + encodeURIComponent(L.join("\r\n") + "\r\n");
+    a.download = "who-up-" + titleOf(e).replace(/[^\w]+/g, "-").toLowerCase() + ".ics";
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+
+  // ================= BOARD =================
+  function boardView() {
+    let board = null, viewingGroup = false, example = false;
+    const okBoard = o => o && typeof o === "object" && okPeople(o.p);
+    if (hash.startsWith("#g=") || hash.startsWith("#c=")) {
+      try { const o = dec(hash.slice(3)); const b = Array.isArray(o) ? { p: o } : o; if (okBoard(b)) { board = { n: String(b.n || "the crew").slice(0, 30), p: clean(b.p) }; viewingGroup = true; } } catch {}
+      if (!board) { $("badbar").hidden = false; $("badok").onclick = () => { $("badbar").hidden = true; history.replaceState(null, "", location.pathname); }; }
+    }
+    if (!board) {
+      try { const o = JSON.parse(localStorage.getItem(KEY)); if (okBoard(o)) { board = { n: String(o.n || "the crew").slice(0,30), p: clean(o.p) }; example = !!o.ex; } } catch {}
+    }
+    if (!board) { // carry over clocks saved by the older Meridians version
+      for (const k of OLD) { try { const o = JSON.parse(localStorage.getItem(k)); const b = Array.isArray(o) ? { p: o } : o; if (okBoard(b)) { board = { n: "the crew", p: clean(b.p) }; break; } } catch {} }
+    }
+    if (!board) board = { n: "the crew", p: [] };
+    let people = board.p;
+
+    const save = () => {
+      if (viewingGroup) history.replaceState(null, "", "#g=" + enc({ n: board.n, p: people }));
+      else try { localStorage.setItem(KEY, JSON.stringify({ n: board.n, p: people, ex: example })); } catch {}
+    };
+
+    // group / example banners
+    const gbar = $("grpbar");
+    if (viewingGroup) {
+      gbar.hidden = false;
+      $("grptxt").textContent = `You opened "${board.n}", a group someone shared with you.`;
+      $("grpsave").onclick = () => {
+        let mine = null; try { mine = JSON.parse(localStorage.getItem(KEY)); } catch {}
+        if (mine && okBoard(mine) && mine.p.length && !confirm("Replace the board already saved on this phone with this group?")) return;
+        viewingGroup = false; example = false; gbar.hidden = true;
+        history.replaceState(null, "", location.pathname); save();
+      };
+    }
+    const exbar = $("exbar");
+    $("exclear").onclick = () => { people = []; example = false; save(); build(); };
+
+    // ---- clocks ----
+    const grid = $("grid");
+    const ticks = Array.from({length:12},(_,i)=>{ const a=i*30*Math.PI/180, q=i%3===0, r1=q?38:41, r2=46; return `<line class="tick${q?" q":""}" x1="${50+r1*Math.sin(a)}" y1="${50-r1*Math.cos(a)}" x2="${50+r2*Math.sin(a)}" y2="${50-r2*Math.cos(a)}"/>`; }).join("");
+    let cards = [];
+    function build() {
+      grid.innerHTML = people.map((_, i) => `
+        <article class="card clock" tabindex="0" data-i="${i}">
+          <button class="x" type="button" data-x="${i}" aria-label="Remove">×</button>
+          <div class="top"><span class="who"></span><span class="glyph"></span></div>
+          <div class="mood"></div>
+          <svg class="dial" viewBox="0 0 100 100" aria-hidden="true">
+            <circle class="face" cx="50" cy="50" r="48"/>${ticks}
+            <line class="hand h" x1="50" y1="50" x2="50" y2="27" stroke-width="3.2"/>
+            <line class="hand m" x1="50" y1="50" x2="50" y2="16" stroke-width="2.2"/>
+            <line class="hand sec s" x1="50" y1="58" x2="50" y2="12"/>
+            <circle cx="50" cy="50" r="2.4" fill="#e8a24a"/>
+          </svg>
+          <div class="digital"><span class="hm"></span><span class="ss"></span></div>
+          <div class="meta"><span class="city"></span><span class="rel"></span></div>
+        </article>`).join("") +
+        (people.length && people.length < MAX ? `<button class="card add" type="button" id="addTile" ${document.body.classList.contains("editing") ? "" : "hidden"}><span><b>＋</b>Add a clock</span></button>` : "");
+      cards = [...grid.querySelectorAll(".clock")];
+      $("empty").hidden = people.length > 0;
+      $("editBtn").hidden = $("shareGrp").hidden = people.length === 0;
+      if (!people.length) setEditing(false);
+      $("gname").textContent = people.length ? board.n : "";
+      exbar.hidden = !example || viewingGroup;
+      const t = $("addTile"); if (t) t.onclick = () => openEd(-1);
+      render(); renderPrev();
+    }
+    function render() {
+      const now = new Date(), nowMs = now.getTime(), loc = parts(now, devTz), locWall = wall(loc);
+      people.forEach((p, i) => {
+        const c = cards[i]; if (!c) return;
+        const t = parts(now, p.tz), [a, b] = palette(t.hour);
+        c.style.background = `linear-gradient(160deg, ${a}, ${b})`;
+        c.querySelector(".who").textContent = p.name || "—";
+        c.querySelector(".glyph").textContent = (t.hour >= 6 && t.hour < 18) ? "☀︎" : "☾";
+        c.querySelector(".mood").textContent = MOODS(t.hour);
+        c.querySelector(".hm").textContent = `${pad(t.hour)}:${pad(t.minute)}`;
+        c.querySelector(".ss").textContent = pad(t.second);
+        const set = (k, deg) => { const el = c.querySelector("."+k); el.style.transformOrigin = "50px 50px"; el.style.transform = `rotate(${deg}deg)`; };
+        set("h", (t.hour%12)*30 + t.minute*.5); set("m", t.minute*6 + t.second*.1); set("s", t.second*6);
+        const mins = Math.round((wall(t) - locWall) / 60000), dd = dayNo(t) - dayNo(loc);
+        const diff = mins === 0 ? "same time as you" : `${mins>0?"+":"−"}${Math.floor(Math.abs(mins)/60)}${Math.abs(mins)%60?":"+pad(Math.abs(mins)%60):""} h`;
+        const day = dd === 0 ? "today" : dd === 1 ? "tomorrow" : dd === -1 ? "yesterday" : "";
+        c.querySelector(".city").textContent = `${p.city || cityOf(p.tz)} · ${abbr(p.tz, nowMs)}`;
+        c.querySelector(".rel").textContent = mins === 0 ? diff : (day ? `${diff} · ${day}` : diff);
+      });
+    }
+    (function loop(){ render(); setTimeout(loop, 1000 - Date.now() % 1000 + 5); })();
+    document.addEventListener("visibilitychange", render);
+
+    // ---- edit mode ----
+    function setEditing(on) {
+      document.body.classList.toggle("editing", on);
+      $("editBtn").textContent = on ? "Done" : "Edit"; $("editBtn").classList.toggle("on", on);
+      const t = $("addTile"); if (t) t.hidden = !on;
+    }
+    $("editBtn").onclick = () => setEditing(!document.body.classList.contains("editing"));
+    $("gname").onclick = () => { if (document.body.classList.contains("editing")) { $("gn").value = board.n; $("gd").showModal(); } };
+    $("gcancel").onclick = () => $("gd").close();
+    $("gform").addEventListener("submit", () => { board.n = $("gn").value.trim() || "the crew"; save(); build(); });
+
+    const ed = $("ed"), nmI = $("nm"), pl = $("pl"), err = $("err");
+    let editing = -1, picked = null;
+    combo(pl, $("plo"), e => { picked = { tz: e.tz, label: e.label }; err.textContent = ""; });
+    function openEd(i) {
+      editing = i; err.textContent = "";
+      const p = i >= 0 ? people[i] : null;
+      $("edh").textContent = p ? "Edit clock" : "Add a clock";
+      $("del").hidden = !p;
+      nmI.value = p ? p.name : ""; pl.value = p ? (p.city || cityOf(p.tz)) : "";
+      picked = p ? { tz: p.tz, label: pl.value } : null;
+      ed.showModal(); if (!p) nmI.focus();
+    }
+    grid.addEventListener("click", e => {
+      const x = e.target.closest("[data-x]");
+      if (x) { e.stopPropagation(); const i = +x.dataset.x; if (confirm(`Remove ${people[i].name || "this clock"}?`)) { people.splice(i, 1); example = false; save(); build(); } return; }
+      const c = e.target.closest(".clock"); if (c && document.body.classList.contains("editing")) openEd(+c.dataset.i);
+    });
+    grid.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.matches(".clock") && document.body.classList.contains("editing")) { e.preventDefault(); openEd(+e.target.dataset.i); } });
+    $("cancel").onclick = () => ed.close();
+    $("del").onclick = () => { if (editing >= 0) { people.splice(editing, 1); example = false; save(); ed.close(); build(); } };
+    $("form").addEventListener("submit", e => {
+      const sel = (picked && picked.label === pl.value.trim()) ? picked : exactPick(pl.value);
+      if (!nmI.value.trim()) { e.preventDefault(); err.textContent = "Give them a name."; return; }
+      if (!sel) { e.preventDefault(); err.textContent = "Pick a city from the list that appears as you type."; return; }
+      const p = { name: nmI.value.trim().slice(0, 24), tz: sel.tz, city: sel.label };
+      if (editing >= 0) people[editing] = p; else people.push(p);
+      save(); build();
+      if (!$("ez").value && people.length) setZone({ tz: people[0].tz, label: people[0].city });
+    });
+    $("firstAdd").onclick = () => { setEditing(true); openEd(-1); };
+    $("loadEx").onclick = () => {
+      people = [
+        { name: "you", tz: "Africa/Johannesburg", city: "Cape Town" },
+        { name: "mo", tz: "America/New_York", city: "New York" },
+        { name: "lee", tz: "Europe/London", city: "London" },
+        { name: "kit", tz: "Australia/Melbourne", city: "Melbourne" }
+      ];
+      example = true; save(); build();
+      if (!$("ez").value) setZone({ tz: people[0].tz, label: people[0].city });
+    };
+    $("shareGrp").onclick = () => share(`${board.n} on who up`, base + "#g=" + enc({ n: board.n, p: people }), $("evmsg"));
+
+    // ---- event composer ----
+    const ty = $("ty"), tc = $("tc"), ho = $("ho"), pd = $("pd"), pt = $("pt"), ln = $("ln"), rp = $("rp"), ez = $("ez"), ic = $("ic"), prev = $("prev");
+    ty.innerHTML = TYPES.map(t => `<option>${t}</option>`).join("") + `<option value="__custom">Custom…</option>`;
+    ln.innerHTML = LENS.map(m => `<option value="${m}">${lenTxt(m)}</option>`).join("");
+    let draft = {}; try { draft = JSON.parse(localStorage.getItem(DRAFT)) || {}; } catch {}
+    let zone = (draft.z && validTz(draft.z.tz)) ? draft.z : (people[0] ? { tz: people[0].tz, label: people[0].city || cityOf(people[0].tz) } : null);
+    ty.value = TYPES.includes(draft.k) ? draft.k : (draft.k ? "__custom" : "Live");
+    tc.value = ty.value === "__custom" ? draft.k : "";
+    ho.value = draft.h || ""; pt.value = /^\d\d:\d\d$/.test(draft.t) ? draft.t : "21:00";
+    ln.value = String(LENS.includes(+draft.l) ? +draft.l : 60); rp.value = draft.r || "";
+    ic.checked = !!draft.x;
+    let dateTouched = /^\d{4}-\d\d-\d\d$/.test(draft.d) && draft.d >= (zone ? todayIn(zone.tz) : "");
+    if (dateTouched) pd.value = draft.d;
+    function setZone(z) { zone = z; ez.value = z.label; renderPrev(); }
+    if (zone) ez.value = zone.label;
+    combo(ez, $("ezo"), e => setZone({ tz: e.tz, label: e.label }));
+    ez.addEventListener("blur", () => { ez.value = zone ? zone.label : ""; });
+
+    function current() {
+      const k = ty.value === "__custom" ? (tc.value.trim() || "Live") : ty.value;
+      if (!zone) return null;
+      if (!dateTouched) pd.value = todayIn(zone.tz);
+      return { v: 1, k, h: ho.value.trim(), d: pd.value, t: pt.value || "21:00", z: zone, l: +ln.value, r: rp.value, ...(ic.checked && people.length ? { x: people } : {}) };
+    }
+    function renderPrev() {
+      $("tcw").hidden = ty.value !== "__custom";
+      const e = current();
+      try { localStorage.setItem(DRAFT, JSON.stringify({ k: ty.value === "__custom" ? tc.value : ty.value, h: ho.value, d: dateTouched ? pd.value : "", t: pt.value, l: ln.value, r: rp.value, z: zone, x: ic.checked })); } catch {}
+      const okBtns = !!(e && /^\d{4}-\d\d-\d\d$/.test(e.d));
+      ["copyEv","shareEv"].forEach(id => $(id).disabled = !okBtns);
+      $("peek").hidden = !okBtns;
+      if (!okBtns) { prev.innerHTML = `<div class="r"><div class="rl"><small>Pick the city it's happening in to see everyone's time.</small></div></div>`; return; }
+      $("peek").href = base + "#e=" + enc(e);
+      const u = nextStart(e), srcDay = dayNo(parts(new Date(u), e.z.tz));
+      const rows = [{ name: titleOf(e), tz: e.z.tz, city: e.z.label, src: true }, ...people.map(p => ({ name: p.name, tz: p.tz, city: p.city || cityOf(p.tz) }))];
+      prev.innerHTML = rows.map(r => {
+        const t = parts(new Date(u), r.tz), dd = dayNo(t) - srcDay;
+        const tag = r.src ? (e.r ? repTxt(e.r) : "event time") : dd === 0 ? "same day" : dd > 0 ? "next day" : "day before";
+        return `<div class="r${r.src ? " src" : ""}"><div class="rl"><b>${esc(r.name)}</b><small>${esc(r.city)} · ${esc(abbr(r.tz, u))}</small></div><div class="rt">${pad(t.hour)}:${pad(t.minute)}<small>${esc(fmtDay(u, r.tz))} · ${tag}</small></div></div>`;
+      }).join("");
+    }
+    ty.addEventListener("change", () => { if (ty.value === "Daily live") rp.value = "d"; renderPrev(); if (ty.value === "__custom") tc.focus(); });
+    [tc, ho, pt, ln, rp, ic].forEach(el => el.addEventListener("input", renderPrev));
+    rp.addEventListener("change", renderPrev); ln.addEventListener("change", renderPrev); ic.addEventListener("change", renderPrev);
+    pd.addEventListener("input", () => { dateTouched = !!pd.value; renderPrev(); });
+    const evUrl = () => { const e = current(); return e ? base + "#e=" + enc(e) : null; };
+    $("copyEv").onclick = () => { const u = evUrl(); if (u) copy(u, $("evmsg")); };
+    $("shareEv").onclick = () => { const e = current(); if (e) share(titleOf(e), evUrl(), $("evmsg")); };
+
+    build();
+  }
+
+  // ---------- stale-copy check ----------
+  (async () => {
+    try {
+      const r = await fetch(base + "?chk=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) return;
+      const m = (await r.text()).match(/BUILD = "(\d+)"/);
+      if (m && m[1] !== BUILD) { $("updbar").hidden = false; $("upd").onclick = () => { location.href = base + "?v=" + m[1] + location.hash; }; }
+    } catch {}
+  })();
+})();
+</script>
+</body>
+</html>
